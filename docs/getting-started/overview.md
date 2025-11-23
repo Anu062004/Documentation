@@ -26,10 +26,10 @@ Before you begin, make sure you have:
 
 ## Next Steps
 
-- [Installation Guide](/docs/getting-started/installation) - Set up Hawkeye
-- [Quickstart Tutorial](/docs/getting-started/quickstart) - Run your first incident prediction
+- [Installation Guide](/getting-started/installation) - Set up Hawkeye
+- [Quickstart Tutorial](/getting-started/quickstart) - Run your first incident prediction
 
 ---
 
-Ready to build? Let's start with [Installation](/docs/getting-started/installation)!
+Ready to build? Let's start with [Installation](/getting-started/installation)!
 

@@ -122,7 +122,7 @@ When making predictions, provide features in this format:
 
 ## Next Steps
 
-- [Model Architecture](/docs/ml-model/architecture) - Technical deep dive
-- [Training](/docs/ml-model/training) - Feature engineering in training
-- [Inference](/docs/ml-model/inference) - Feature extraction in production
+- [Model Architecture](/ml-model/architecture) - Technical deep dive
+- [Training](/ml-model/training) - Feature engineering in training
+- [Inference](/ml-model/inference) - Feature extraction in production
 

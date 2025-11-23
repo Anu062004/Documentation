@@ -80,9 +80,9 @@ The API returns a prediction object:
 
 ## What's Next?
 
-- [ML Model Overview](/docs/ml-model/overview) - Learn about the ML architecture
-- [API Reference](/docs/api/overview) - Explore all available endpoints
-- [Integration Guide](/docs/integration/overview) - Integrate with your systems
+- [ML Model Overview](/ml-model/overview) - Learn about the ML architecture
+- [API Reference](/api/overview) - Explore all available endpoints
+- [Integration Guide](/integration/overview) - Integrate with your systems
 
 ---
 

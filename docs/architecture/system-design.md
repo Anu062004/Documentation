@@ -124,6 +124,6 @@ lib/ml/
 
 ## Next Steps
 
-- [Data Flow](/docs/architecture/data-flow) - Detailed data processing
-- [Deployment](/docs/deployment) - Deployment guide
+- [Data Flow](/architecture/data-flow) - Detailed data processing
+- [Deployment](/deployment) - Deployment guide
 

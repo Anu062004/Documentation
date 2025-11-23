@@ -203,5 +203,5 @@ pip list
 
 ---
 
-Still need help? Check the [API Reference](/docs/api/overview) or open a [GitHub issue](https://github.com/SCARPxVeNOM/hawkeye/issues).
+Still need help? Check the [API Reference](/api/overview) or open a [GitHub issue](https://github.com/SCARPxVeNOM/hawkeye/issues).
 

@@ -187,6 +187,6 @@ GET /api/model/info
 
 ## Next Steps
 
-- [Authentication](/docs/api/authentication) - Set up API keys
-- [Examples](/docs/api/examples) - Code examples
+- [Authentication](/api/authentication) - Set up API keys
+- [Examples](/api/examples) - Code examples
 

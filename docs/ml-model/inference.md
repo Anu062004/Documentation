@@ -192,6 +192,6 @@ def predict_with_logging(incident_data):
 
 ## Next Steps
 
-- [API Reference](/docs/api/overview) - API endpoint documentation
-- [Integration](/docs/integration/overview) - Integration guides
+- [API Reference](/api/overview) - API endpoint documentation
+- [Integration](/integration/overview) - Integration guides
 

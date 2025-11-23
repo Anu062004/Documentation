@@ -63,6 +63,6 @@ Ensure the ML model files are in the `xgb_advanced/` directory:
 
 ## Next Steps
 
-- [Quickstart Guide](/docs/getting-started/quickstart) - Run your first prediction
-- [ML Model Overview](/docs/ml-model/overview) - Understand the ML architecture
+- [Quickstart Guide](/getting-started/quickstart) - Run your first prediction
+- [ML Model Overview](/ml-model/overview) - Understand the ML architecture
 

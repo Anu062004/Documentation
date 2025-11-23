@@ -11,7 +11,7 @@ Development: http://localhost:3000/api
 
 ## Authentication
 
-Most endpoints require authentication. See [Authentication Guide](/docs/api/authentication) for details.
+Most endpoints require authentication. See [Authentication Guide](/api/authentication) for details.
 
 ## Response Format
 
@@ -66,7 +66,7 @@ X-RateLimit-Reset: 1640995200
 
 ## Next Steps
 
-- [Endpoints](/docs/api/endpoints) - Complete endpoint reference
-- [Authentication](/docs/api/authentication) - Auth setup
-- [Examples](/docs/api/examples) - Code examples
+- [Endpoints](/api/endpoints) - Complete endpoint reference
+- [Authentication](/api/authentication) - Auth setup
+- [Examples](/api/examples) - Code examples
 

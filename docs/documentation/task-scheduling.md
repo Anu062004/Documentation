@@ -372,7 +372,7 @@ def schedule_dependent_tasks():
 
 ## Next Steps
 
-- [Routine Flow](/docs/documentation/routine-flow) - System workflows
-- [AI Logic](/docs/documentation/ai-logic) - AI processing logic
-- [DB Schema](/docs/documentation/db-schema) - Database structure
+- [Routine Flow](/documentation/routine-flow) - System workflows
+- [AI Logic](/documentation/ai-logic) - AI processing logic
+- [DB Schema](/documentation/db-schema) - Database structure
 

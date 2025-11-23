@@ -135,6 +135,6 @@ Then use the ngrok URL as your webhook endpoint.
 
 ## Next Steps
 
-- [SDK Integration](/docs/integration/sdk) - Official SDKs
-- [API Reference](/docs/api/overview) - Complete API docs
+- [SDK Integration](/integration/sdk) - Official SDKs
+- [API Reference](/api/overview) - Complete API docs
 

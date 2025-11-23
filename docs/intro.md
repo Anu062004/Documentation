@@ -61,5 +61,5 @@ This documentation covers:
 
 ---
 
-Ready to get started? Head to the [Getting Started Guide](/docs/getting-started/overview) to begin.
+Ready to get started? Head to the [Getting Started Guide](/getting-started/overview) to begin.
 

@@ -100,6 +100,6 @@ const API_KEY = process.env.HAWKEYE_API_KEY;
 
 ## Next Steps
 
-- [Endpoints](/docs/api/endpoints) - API reference
-- [Examples](/docs/api/examples) - Integration examples
+- [Endpoints](/api/endpoints) - API reference
+- [Examples](/api/examples) - Integration examples
 

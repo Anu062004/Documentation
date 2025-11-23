@@ -207,6 +207,6 @@ logger.info('Prediction completed', {
 
 ## Next Steps
 
-- [Troubleshooting](/docs/troubleshooting) - Common deployment issues
-- [Architecture](/docs/architecture/overview) - System architecture
+- [Troubleshooting](/troubleshooting) - Common deployment issues
+- [Architecture](/architecture/overview) - System architecture
 

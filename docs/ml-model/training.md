@@ -194,6 +194,6 @@ dump(feature_info, 'feature_info.joblib')
 
 ## Next Steps
 
-- [Inference](/docs/ml-model/inference) - Deploy the trained model
-- [Model Architecture](/docs/ml-model/architecture) - Understand the pipeline
+- [Inference](/ml-model/inference) - Deploy the trained model
+- [Model Architecture](/ml-model/architecture) - Understand the pipeline
 

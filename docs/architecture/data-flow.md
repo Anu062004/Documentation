@@ -187,6 +187,6 @@ async function storePrediction(prediction) {
 
 ## Next Steps
 
-- [Deployment](/docs/deployment) - Deploy your system
-- [Troubleshooting](/docs/troubleshooting) - Common issues
+- [Deployment](/deployment) - Deploy your system
+- [Troubleshooting](/troubleshooting) - Common issues
 

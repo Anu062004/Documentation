@@ -135,6 +135,6 @@ const client = new HawkeyeClient({
 
 ## Next Steps
 
-- [Webhooks](/docs/integration/webhooks) - Event-driven integration
-- [API Reference](/docs/api/overview) - Complete API docs
+- [Webhooks](/integration/webhooks) - Event-driven integration
+- [API Reference](/api/overview) - Complete API docs
 

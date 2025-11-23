@@ -199,6 +199,6 @@ async function predictWithRetry(incidentData: any, maxRetries = 3) {
 
 ## Next Steps
 
-- [Integration Guide](/docs/integration/overview) - Full integration guide
-- [SDK](/docs/integration/sdk) - Official SDK documentation
+- [Integration Guide](/integration/overview) - Full integration guide
+- [SDK](/integration/sdk) - Official SDK documentation
 

@@ -86,8 +86,8 @@ Final Prediction
 
 ## Next Steps
 
-- [Model Architecture](/docs/ml-model/architecture) - Deep dive into the technical details
-- [Features](/docs/ml-model/features) - Understand input features
-- [Training](/docs/ml-model/training) - Learn how to retrain the model
-- [Inference](/docs/ml-model/inference) - Production inference best practices
+- [Model Architecture](/ml-model/architecture) - Deep dive into the technical details
+- [Features](/ml-model/features) - Understand input features
+- [Training](/ml-model/training) - Learn how to retrain the model
+- [Inference](/ml-model/inference) - Production inference best practices
 

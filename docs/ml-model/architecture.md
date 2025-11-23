@@ -158,7 +158,7 @@ print(f"Feature Count: {feature_info['feature_count']}")
 
 ## Next Steps
 
-- [Features](/docs/ml-model/features) - Detailed feature documentation
-- [Training](/docs/ml-model/training) - Retrain the model
-- [Inference](/docs/ml-model/inference) - Production deployment
+- [Features](/ml-model/features) - Detailed feature documentation
+- [Training](/ml-model/training) - Retrain the model
+- [Inference](/ml-model/inference) - Production deployment
 

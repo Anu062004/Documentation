@@ -347,7 +347,7 @@ $$ LANGUAGE plpgsql;
 
 ## Next Steps
 
-- [AI Logic](/docs/documentation/ai-logic) - AI processing details
-- [Routine Flow](/docs/documentation/routine-flow) - System workflows
-- [Task Scheduling](/docs/documentation/task-scheduling) - Scheduled tasks
+- [AI Logic](/documentation/ai-logic) - AI processing details
+- [Routine Flow](/documentation/routine-flow) - System workflows
+- [Task Scheduling](/documentation/task-scheduling) - Scheduled tasks
 

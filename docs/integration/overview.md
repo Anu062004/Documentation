@@ -72,6 +72,6 @@ For event-driven workflows:
 
 ## Next Steps
 
-- [SDK Integration](/docs/integration/sdk) - Official SDK guide
-- [Webhooks](/docs/integration/webhooks) - Webhook setup
+- [SDK Integration](/integration/sdk) - Official SDK guide
+- [Webhooks](/integration/webhooks) - Webhook setup
 

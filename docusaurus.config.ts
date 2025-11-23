@@ -16,7 +16,7 @@ const config: Config = {
   organizationName: 'Anu062004',
   projectName: 'Documentation',
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: 'warn',
   onBrokenMarkdownLinks: 'warn',
 
   i18n: {

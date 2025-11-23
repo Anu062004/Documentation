@@ -396,7 +396,7 @@ def integration_routine(external_data):
 
 ## Next Steps
 
-- [AI Logic](/docs/documentation/ai-logic) - AI/ML logic details
-- [Task Scheduling](/docs/documentation/task-scheduling) - Scheduled routines
-- [DB Schema](/docs/documentation/db-schema) - Data storage structure
+- [AI Logic](/documentation/ai-logic) - AI/ML logic details
+- [Task Scheduling](/documentation/task-scheduling) - Scheduled routines
+- [DB Schema](/documentation/db-schema) - Data storage structure
 

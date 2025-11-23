@@ -92,6 +92,6 @@ Hawkeye consists of several key components:
 
 ## Next Steps
 
-- [System Design](/docs/architecture/system-design) - Detailed design
-- [Data Flow](/docs/architecture/data-flow) - Data processing flow
+- [System Design](/architecture/system-design) - Detailed design
+- [Data Flow](/architecture/data-flow) - Data processing flow
 
